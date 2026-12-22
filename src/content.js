@@ -42,8 +42,9 @@ export const projects = [
     name: "Sprint",
     image: sprint,
     summary:
-      "My BrainStation final project. Sprint helps people who are new to Vancouver, or new to running, find routes, local races and others to run with.",
-    tech: "React, Node.js, Express, MongoDB",
+      "My BrainStation final project, rebuilt. Explore running routes around Vancouver, draw your own, and keep a log of your runs and races.",
+    tech: "React, MapLibre, Vite",
+    live: "https://codeecodes.github.io/capstone-codee-palmer/",
     code: "https://github.com/CodeeCodes/capstone-codee-palmer",
   },
   {
