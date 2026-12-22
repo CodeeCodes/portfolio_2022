@@ -1,6 +1,7 @@
 import React from "react";
 import { createRoot } from "react-dom/client";
-import "@fontsource-variable/archivo/wdth.css";
+import "@fontsource-variable/bodoni-moda";
+import "@fontsource-variable/hanken-grotesk";
 import App from "./App";
 import "./styles/main.scss";
 

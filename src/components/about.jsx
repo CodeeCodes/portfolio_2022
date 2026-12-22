@@ -1,10 +1,12 @@
 import React from "react";
 import demoDay from "../assets/photos/demo_day.webp";
-import { about } from "../content";
+import { about, skills } from "../content";
 
 export default function About() {
+  const [first, ...rest] = about;
   return (
-    <section className="about">
+    <section className="about" id="about">
+      <h2>{first}</h2>
       <figure>
         <img
           src={demoDay}
@@ -16,10 +18,17 @@ export default function About() {
         <figcaption>With Sprint at BrainStation Demo Day</figcaption>
       </figure>
       <div>
-        <h2>About me</h2>
-        {about.map((text) => (
+        {rest.map((text) => (
           <p key={text}>{text}</p>
         ))}
+        <dl>
+          {skills.map((group) => (
+            <div key={group.name}>
+              <dt>{group.name}</dt>
+              <dd>{group.list}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );

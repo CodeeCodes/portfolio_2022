@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import emailjs from "@emailjs/browser";
-import { EMAIL } from "../content";
+import { EMAIL, links } from "../content";
 
 export default function Contact() {
   // "idle", "sending", "sent" or "error"
@@ -23,11 +23,17 @@ export default function Contact() {
   };
 
   return (
-    <footer className="contact">
+    <footer className="contact" id="contact">
       <div>
-        <h2>Contact me</h2>
+        <h2>Let's build something</h2>
         <p>I'm open to new projects and collaborations.</p>
-        <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+        <ul>
+          {links.map((link) => (
+            <li key={link.name}>
+              <a href={link.url}>{link.name === "Email" ? EMAIL : link.name}</a>
+            </li>
+          ))}
+        </ul>
       </div>
       <form onSubmit={sendEmail}>
         <label>
