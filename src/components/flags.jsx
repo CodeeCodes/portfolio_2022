@@ -29,8 +29,9 @@ const FLAGS = {
 export default function Flags({ word }) {
   return (
     <div className="flags" role="img" aria-label={`${word} in signal flags`}>
+      {/* Without a width and height, Safari can draw each one 300 pixels wide */}
       {[...word].map((letter, index) => (
-        <svg viewBox="0 0 30 30" key={index}>
+        <svg viewBox="0 0 30 30" width="30" height="30" key={index}>
           {FLAGS[letter].map(([fill, d]) => (
             <path fill={fill} d={d} key={d} />
           ))}
