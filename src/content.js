@@ -1,4 +1,6 @@
 // All the words on the site live here, so they are easy to change
+import bandsite from "./assets/photos/bandsite.webp";
+import brainflix from "./assets/photos/brainflix.webp";
 import infinite from "./assets/photos/infinite.webp";
 import movie from "./assets/photos/movie.webp";
 import particle from "./assets/photos/particle.webp";
@@ -46,6 +48,24 @@ export const projects = [
     tech: "React, MapLibre, Vite",
     live: "https://codeecodes.github.io/capstone-codee-palmer/",
     code: "https://github.com/CodeeCodes/capstone-codee-palmer",
+  },
+  {
+    name: "BrainFlix",
+    image: brainflix,
+    summary:
+      "A video site where you can search, like, comment, and upload your own videos.",
+    tech: "React, Vite, IndexedDB",
+    live: "https://codeecodes.github.io/brainflix-project/",
+    code: "https://github.com/CodeeCodes/brainflix-project",
+  },
+  {
+    name: "BandSite",
+    image: bandsite,
+    summary:
+      "A fan page for the band Justice, with a photo gallery, music and comments.",
+    tech: "HTML, CSS, JavaScript",
+    live: "https://codeecodes.github.io/bandsite-codee-palmer/",
+    code: "https://github.com/CodeeCodes/bandsite-codee-palmer",
   },
   {
     name: "Movie Fight",
