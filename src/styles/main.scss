@@ -138,8 +138,7 @@ section {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: clamp(64px, 9vw, 120px) clamp(24px, 3vw, 40px);
   margin-top: clamp(36px, 5vw, 64px);
-  article:first-child,
-  article:nth-child(4) {
+  article:first-child {
     grid-column: 1 / -1;
     .caption {
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -347,7 +346,6 @@ section {
 @media (max-width: 700px) {
   .features,
   .features article:first-child .caption,
-  .features article:nth-child(4) .caption,
   .about,
   .contact {
     grid-template-columns: minmax(0, 1fr);

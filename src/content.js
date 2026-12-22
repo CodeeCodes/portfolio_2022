@@ -7,6 +7,8 @@ import brainflixPhone from "./assets/photos/brainflix_phone.webp";
 import infinite from "./assets/photos/infinite.webp";
 import movie from "./assets/photos/movie.webp";
 import particle from "./assets/photos/particle.webp";
+import passage from "./assets/photos/passage_planner.webp";
+import passagePhone from "./assets/photos/passage_planner_phone.webp";
 import pokemon from "./assets/photos/pokemon.webp";
 import pokemonPhone from "./assets/photos/pokemon_phone.webp";
 import sprint from "./assets/photos/sprint.webp";
@@ -38,6 +40,17 @@ export const skills = [
 
 // The ones with a phone picture and a colour are shown large
 export const projects = [
+  {
+    name: "Passage Planner",
+    image: passage,
+    phone: passagePhone,
+    colour: "#a52a68",
+    summary:
+      "My two careers in one app. Plan a sea passage on a chart, with courses, arrival time, fuel, and the wind and waves on the way.",
+    tech: "React, MapLibre, Open-Meteo, Vite",
+    live: "https://codeecodes.github.io/passage-planner/",
+    code: "https://github.com/CodeeCodes/passage-planner",
+  },
   {
     name: "Pokémon TCG Prices",
     image: pokemon,
