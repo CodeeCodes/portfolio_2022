@@ -21,7 +21,7 @@ export default function Hero() {
       </div>
       <div className="name">
         <h1>Codee J Palmer</h1>
-        <p>Full-stack web developer and yacht captain</p>
+        <p>Former yacht captain, now in yacht management. I build software for the industry.</p>
       </div>
     </header>
   );
