@@ -1,5 +1,6 @@
 // All the words on the site live here, so they are easy to change
 import bandsite from "./assets/photos/bandsite.webp";
+import becauseYouLike from "./assets/photos/because_you_like.webp";
 import brainflix from "./assets/photos/brainflix.webp";
 import infinite from "./assets/photos/infinite.webp";
 import movie from "./assets/photos/movie.webp";
@@ -48,6 +49,15 @@ export const projects = [
     tech: "React, MapLibre, Vite",
     live: "https://codeecodes.github.io/capstone-codee-palmer/",
     code: "https://github.com/CodeeCodes/capstone-codee-palmer",
+  },
+  {
+    name: "Because You Like",
+    image: becauseYouLike,
+    summary:
+      "Finds TED talks by topic and mood. Started at a hackathon with a team of seven.",
+    tech: "React, Vite",
+    live: "https://codeecodes.github.io/Hackathon-3D/",
+    code: "https://github.com/CodeeCodes/Hackathon-3D",
   },
   {
     name: "BrainFlix",
