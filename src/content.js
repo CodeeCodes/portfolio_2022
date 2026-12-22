@@ -13,7 +13,7 @@ import pokemon from "./assets/photos/pokemon.webp";
 import pokemonPhone from "./assets/photos/pokemon_phone.webp";
 import sprint from "./assets/photos/sprint.webp";
 import sprintPhone from "./assets/photos/sprint_phone.webp";
-import cv from "./assets/photos/CODEE_CV.pdf";
+import cv from "./assets/photos/Codee_Palmer_CV.pdf";
 
 export const EMAIL = "codeecodes92@gmail.com";
 
