@@ -25,8 +25,8 @@ export default function Contact() {
   return (
     <footer className="contact" id="contact">
       <div>
-        <h2>Let's build something</h2>
-        <p>I'm open to new projects and collaborations.</p>
+        <h2>Get in touch</h2>
+        <p>Yachts, software, or both: I'd like to hear from you.</p>
         <ul>
           {links.map((link) => (
             <li key={link.name}>

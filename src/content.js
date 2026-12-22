@@ -28,7 +28,7 @@ export const about = [
   "I came to web development from the sea.",
   "As a chief officer and then a captain on private and charter yachts, I've run crews, budgets and everything on board from navigation to IT.",
   "I taught myself the basics of web development with online courses, then trained at BrainStation in Vancouver. My final project there was Sprint, a running app I designed and built, and showed at Demo Day.",
-  "I'm from South Africa and live in the USA. I work as a freelance developer, building websites and apps with React and Node.js.",
+  "I'm from South Africa and live in the USA. I now work in yacht management, and build software for the industry.",
 ];
 
 export const skills = [
