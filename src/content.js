@@ -1,12 +1,16 @@
 // All the words on the site live here, so they are easy to change
 import bandsite from "./assets/photos/bandsite.webp";
 import becauseYouLike from "./assets/photos/because_you_like.webp";
+import becauseYouLikePhone from "./assets/photos/because_you_like_phone.webp";
 import brainflix from "./assets/photos/brainflix.webp";
+import brainflixPhone from "./assets/photos/brainflix_phone.webp";
 import infinite from "./assets/photos/infinite.webp";
 import movie from "./assets/photos/movie.webp";
 import particle from "./assets/photos/particle.webp";
 import pokemon from "./assets/photos/pokemon.webp";
+import pokemonPhone from "./assets/photos/pokemon_phone.webp";
 import sprint from "./assets/photos/sprint.webp";
+import sprintPhone from "./assets/photos/sprint_phone.webp";
 import cv from "./assets/photos/CODEE_CV.pdf";
 
 export const EMAIL = "codeecodes92@gmail.com";
@@ -19,7 +23,8 @@ export const links = [
 ];
 
 export const about = [
-  "I came to web development from the sea. As a chief officer and then a captain on private and charter yachts, I've run crews, budgets and everything on board from navigation to IT.",
+  "I came to web development from the sea.",
+  "As a chief officer and then a captain on private and charter yachts, I've run crews, budgets and everything on board from navigation to IT.",
   "I taught myself the basics of web development with online courses, then trained at BrainStation in Vancouver. My final project there was Sprint, a running app I designed and built, and showed at Demo Day.",
   "I'm from South Africa and live in the USA. I work as a freelance developer, building websites and apps with React and Node.js.",
 ];
@@ -31,10 +36,13 @@ export const skills = [
   { name: "Tools", list: "Git, GitHub, Jest, Jira, Trello" },
 ];
 
+// The ones with a phone picture and a colour are shown large
 export const projects = [
   {
     name: "Pokémon TCG Prices",
     image: pokemon,
+    phone: pokemonPhone,
+    colour: "#8e0b10",
     summary:
       "Search every Pokémon card and set, check current prices, and keep track of what your own collection is worth.",
     tech: "React, Vite, Sass",
@@ -44,6 +52,8 @@ export const projects = [
   {
     name: "Sprint",
     image: sprint,
+    phone: sprintPhone,
+    colour: "#17445e",
     summary:
       "My BrainStation final project, rebuilt. Explore running routes around Vancouver, draw your own, and keep a log of your runs and races.",
     tech: "React, MapLibre, Vite",
@@ -53,6 +63,8 @@ export const projects = [
   {
     name: "Because You Like",
     image: becauseYouLike,
+    phone: becauseYouLikePhone,
+    colour: "#ffd23f",
     summary:
       "Finds TED talks by topic and mood. Started at a hackathon with a team of seven.",
     tech: "React, Vite",
@@ -62,6 +74,8 @@ export const projects = [
   {
     name: "BrainFlix",
     image: brainflix,
+    phone: brainflixPhone,
+    colour: "#0b4a80",
     summary:
       "A video site where you can search, like, comment, and upload your own videos.",
     tech: "React, Vite, IndexedDB",

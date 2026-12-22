@@ -1,6 +1,5 @@
 import React from "react";
 import tableMountain from "../assets/photos/table_mountain.webp";
-import { links } from "../content";
 import Flags from "./flags";
 
 export default function Hero() {
@@ -12,16 +11,18 @@ export default function Hero() {
         width="2400"
         height="1350"
       />
-      <Flags word="CODEE" />
-      <h1>Codee J Palmer</h1>
-      <p>Full-stack web developer and yacht captain</p>
-      <nav aria-label="Profiles">
-        {links.map((link) => (
-          <a href={link.url} key={link.name}>
-            {link.name}
-          </a>
-        ))}
-      </nav>
+      <div className="bar">
+        <Flags word="CODEE" />
+        <nav>
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div className="name">
+        <h1>Codee J Palmer</h1>
+        <p>Full-stack web developer and yacht captain</p>
+      </div>
     </header>
   );
 }
