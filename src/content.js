@@ -1,0 +1,74 @@
+// All the words on the site live here, so they are easy to change
+import infinite from "./assets/photos/infinite.webp";
+import movie from "./assets/photos/movie.webp";
+import particle from "./assets/photos/particle.webp";
+import pokemon from "./assets/photos/pokemon.webp";
+import sprint from "./assets/photos/sprint.webp";
+import cv from "./assets/photos/CODEE_CV.pdf";
+
+export const EMAIL = "codeecodes92@gmail.com";
+
+export const links = [
+  { name: "GitHub", url: "https://github.com/CodeeCodes" },
+  { name: "LinkedIn", url: "https://www.linkedin.com/in/codeepalmer/" },
+  { name: "CV", url: cv },
+  { name: "Email", url: `mailto:${EMAIL}` },
+];
+
+export const about = [
+  "I came to web development from the sea. As a chief officer and then a captain on private and charter yachts, I've run crews, budgets and everything on board from navigation to IT.",
+  "I taught myself the basics of web development with online courses, then trained at BrainStation in Vancouver. My final project there was Sprint, a running app I designed and built, and showed at Demo Day.",
+  "I'm from South Africa and live in the USA. I work as a freelance developer, building websites and apps with React and Node.js.",
+];
+
+export const skills = [
+  { name: "Front end", list: "JavaScript, React, HTML, CSS, Sass" },
+  { name: "Back end", list: "Node.js, Express, MongoDB, PHP" },
+  { name: "Blockchain", list: "Solidity" },
+  { name: "Tools", list: "Git, GitHub, Jest, Jira, Trello" },
+];
+
+export const projects = [
+  {
+    name: "Pokémon TCG Prices",
+    image: pokemon,
+    summary:
+      "Search every Pokémon card and set, check current prices, and keep track of what your own collection is worth.",
+    tech: "React, Vite, Sass",
+    live: "https://codeecodes.github.io/Pokemon_TCG_prices/",
+    code: "https://github.com/CodeeCodes/Pokemon_TCG_prices",
+  },
+  {
+    name: "Sprint",
+    image: sprint,
+    summary:
+      "My BrainStation final project. Sprint helps people who are new to Vancouver, or new to running, find routes, local races and others to run with.",
+    tech: "React, Node.js, Express, MongoDB",
+    code: "https://github.com/CodeeCodes/capstone-codee-palmer",
+  },
+  {
+    name: "Movie Fight",
+    image: movie,
+    summary:
+      "Pick two movies and see which one wins on ratings, box office and awards.",
+    tech: "JavaScript, OMDb API",
+    live: "https://codeecodes.github.io/movie-fight/",
+    code: "https://github.com/CodeeCodes/movie-fight",
+  },
+  {
+    name: "Infinite Scroll",
+    image: infinite,
+    summary: "A photo wall that keeps loading as you scroll.",
+    tech: "React, Vite",
+    live: "https://codeecodes.github.io/infinite-scroll/",
+    code: "https://github.com/CodeeCodes/infinite-scroll",
+  },
+  {
+    name: "Particle Background",
+    image: particle,
+    summary: "Moving particles that connect when they get close.",
+    tech: "JavaScript, p5.js",
+    live: "https://codeecodes.github.io/particle-background/",
+    code: "https://github.com/CodeeCodes/particle-background",
+  },
+];
