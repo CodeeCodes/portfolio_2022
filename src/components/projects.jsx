@@ -1,8 +1,14 @@
-import React from "react";
+import React, { useCallback, useState } from "react";
 import { projects } from "../content";
+import Player from "./player";
 
-const Links = ({ project }) => (
+const Links = ({ project, onPlay }) => (
   <p className="links">
+    {onPlay && (
+      <button type="button" onClick={onPlay} aria-label={`Play ${project.name}`}>
+        Play it here
+      </button>
+    )}
     <a href={project.live} aria-label={`Open ${project.name}`}>
       Open it
     </a>
@@ -13,6 +19,9 @@ const Links = ({ project }) => (
 );
 
 export default function Projects() {
+  const [playing, setPlaying] = useState(null);
+  const stop = useCallback(() => setPlaying(null), []);
+
   return (
     <section id="work">
       <h2>Work</h2>
@@ -25,6 +34,11 @@ export default function Projects() {
               <a
                 className="stage"
                 href={project.live}
+                onClick={(event) => {
+                  if (!project.game) return;
+                  event.preventDefault();
+                  setPlaying(project);
+                }}
                 style={{ backgroundColor: project.colour }}
                 tabIndex="-1"
                 aria-hidden="true"
@@ -44,7 +58,10 @@ export default function Projects() {
                 <div>
                   <p>{project.summary}</p>
                   <p className="tech">{project.tech}</p>
-                  <Links project={project} />
+                  <Links
+                    project={project}
+                    onPlay={project.game && (() => setPlaying(project))}
+                  />
                 </div>
               </div>
             </article>
@@ -64,6 +81,7 @@ export default function Projects() {
             </article>
           ))}
       </div>
+      {playing && <Player project={playing} onClose={stop} />}
     </section>
   );
 }
