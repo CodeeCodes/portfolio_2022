@@ -40,7 +40,8 @@ export const skills = [
   { name: "Tools", list: "Git, GitHub, Jest, Jira, Trello" },
 ];
 
-// The ones with a phone picture and a colour are shown large
+// The ones with a phone picture and a colour are shown large.
+// The ones marked as a game can be played on the page.
 export const projects = [
   {
     name: "Passage Planner",
@@ -55,6 +56,7 @@ export const projects = [
   },
   {
     name: "Stern To",
+    game: true,
     image: stern,
     phone: sternPhone,
     colour: "#0a6b7c",
