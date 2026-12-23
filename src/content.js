@@ -13,6 +13,8 @@ import pokemon from "./assets/photos/pokemon.webp";
 import pokemonPhone from "./assets/photos/pokemon_phone.webp";
 import sprint from "./assets/photos/sprint.webp";
 import sprintPhone from "./assets/photos/sprint_phone.webp";
+import stern from "./assets/photos/stern_to.webp";
+import sternPhone from "./assets/photos/stern_to_phone.webp";
 import cv from "./assets/photos/Codee_Palmer_CV.pdf";
 
 export const EMAIL = "codeecodes92@gmail.com";
@@ -50,6 +52,17 @@ export const projects = [
     tech: "React, MapLibre, Open-Meteo, Vite",
     live: "https://codeecodes.github.io/passage-planner/",
     code: "https://github.com/CodeeCodes/passage-planner",
+  },
+  {
+    name: "Stern To",
+    image: stern,
+    phone: sternPhone,
+    colour: "#0a6b7c",
+    summary:
+      "A game about backing a 50 metre yacht into a tight berth, with two engines, a bow thruster and the wind against you. Every scratch goes on the bill.",
+    tech: "JavaScript, Canvas, Web Audio",
+    live: "https://codeecodes.github.io/stern-to/",
+    code: "https://github.com/CodeeCodes/stern-to",
   },
   {
     name: "Pokémon TCG Prices",
